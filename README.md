@@ -43,7 +43,7 @@ curl http://localhost:8080/api/hello
 
 The container listens on port **8080**.
 
-## Deploy to Azure (lesson)
+## Deploy to Azure
 
 Pick a hosting option and deploy **from this repository**:
 
@@ -52,7 +52,7 @@ Pick a hosting option and deploy **from this repository**:
   Actions workflow for you).
 - **Azure VM** - create a VM, install the .NET runtime, publish and run the app yourself.
 - **Azure Container Apps / Container Instances** - use the included `Dockerfile`.
-- **Azure Functions** - host the API endpoint (`/api/hello`) as an HTTP-triggered function.
+- **Azure Functions** - not supported in this repo.
 
 Rules for the lesson: work only in **your own resource group**, watch your
 **budget** in Cost Management, and **delete your resources** when done.
